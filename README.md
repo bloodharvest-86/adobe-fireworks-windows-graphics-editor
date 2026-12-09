@@ -1,0 +1,1 @@
+# adobe-fireworks-windows-graphics-editor
